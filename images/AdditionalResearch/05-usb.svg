@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="576" viewBox="0 0 1024 576">
+<title>Inner Weather: Serial connection</title>
+<rect width="1024" height="576" fill="#080f1c"/>
+<text x="55" y="54" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#adbdcd">INNER WEATHER     /     ARDUINO UNO</text>
+<text x="969" y="54" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="end" fill="#adbdcd">05   /   05</text>
+<text x="55" y="123" font-family="Arial, sans-serif" font-size="56" font-weight="600" text-anchor="start" fill="#f6fafb">Serial connection</text>
+<text x="55" y="204" font-family="Arial, sans-serif" font-size="31" font-weight="400" text-anchor="start" fill="#adbdcd">Original project port</text><text x="55" y="265" font-family="Arial, sans-serif" font-size="48" font-weight="400" text-anchor="start" fill="#fb825c">/dev/cu.usbmodem1401</text><path d="M55 309 L969 309" stroke="#44505c" stroke-width="3"/><text x="55" y="376" font-family="Arial, sans-serif" font-size="31" font-weight="400" text-anchor="start" fill="#adbdcd">Connected Uno</text><text x="55" y="437" font-family="Arial, sans-serif" font-size="48" font-weight="400" text-anchor="start" fill="#78e7ba">/dev/cu.usbmodem11401</text><text x="55" y="535" font-family="Arial, sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#adbdcd">9600 baud. The first verified signal was IW,128.</text>
+</svg>

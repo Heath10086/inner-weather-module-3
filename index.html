@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Physical Computing Fall 2026</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+body,h1,h2,h3,h4,h5 {
+  font-family: "Poppins", sans-serif
+  }
+body {
+  font-size:16px;
+  }
+h1 { 
+  font-size:30px;
+  }
+h2 {
+  font-size:25px;
+  }
+  h3 {
+  font-size:18px;
+  }
+img {
+  width: 100%;
+  height: 100%;
+}
+.grid {
+  display: inline-grid;
+  grid-template-columns: auto auto auto auto auto;;
+}
+.w3-half img{
+  margin-bottom:-6px;
+  margin-top:16px;
+  opacity:0.8;
+  cursor:pointer
+  } */
+.w3-half img:hover{
+  opacity:1
+  }
+
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+</style>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-light-grey w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:200px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-display-topleft" style="display:none;font-size:22px"></a>
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b>IXD<br>DESN 30146<br>Fall 2026</b></h3>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#Home" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#Module3" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 3</a> 
+    <a href="#Workshop1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 1</a> 
+    <a href="#Workshop2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 2</a>
+    <a href="#Activity1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 1</a> 
+    <a href="#Activity2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 2</a>
+    <a href="#AdditionalResearch" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Additional Research or Workshops</a>
+    <a href="#Project2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project 2 Prototype</a> 
+  </div>
+</nav>
+
+<!-- Top menu on small screens
+<header class="w3-container w3-top w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
+  <span>Menu</span>
+</header> -->
+
+<!-- 
+  if you want to link your image to a video use one of the following alt links as an example:
+
+  alt="test1Lorem ipsum dolor sit amet, consectetur adipiscing elit test1Lorem ipsum dolor sit amet, consectetur adipiscing elit <a href='https://www.youtube.com/embed/tgbNymZ7vqY' target='_blank'><p>Project Video Link</p></a>"> 
+  alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit <div class='container'><iframe class='responsive-iframe' src='https://www.youtube.com/embed/tgbNymZ7vqY'></iframe></div>">
+
+-->
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:220px;margin-right:20px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="default">
+    <h1 class="w3-jumbo" id="Home"><b>Physical Computing</b></h1>
+    <h1 class="w3-xxxlarge w3-text-blue"><b>Weekly Activity Template</b></h1>
+      <h1 class="w3-xxxlarge w3-text-blue"><b>Jingchou Huang — Inner Weather: Type Tides is an interactive projection for studying, resting and taking a break.</b></h1>
+    <hr style="width:50px;border:5px solid grey" class="w3-round">
+  </div>
+  <!-- Boilerplate -->
+  <div id="Module2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Module 3</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Activity Research</h2>
+    <h3>I tested how a physical knob, a hand gesture and a single word could change the atmosphere of a room without pulling attention away from reading.
+    </h3>
+  </div>
+  
+  <!-- Project 1 Photo grid (modal) -->
+  <div id="Workshop1" >
+    <h2>Workshop 1</h2>
+    <div class="grid">
+      <img src="images/Workshop1/01-kitchen-setup.jpg" style="width:100%" onclick="onClick(this)" alt="For our bodystorming exercise, The First-Time Home Cook, we turned a classroom desk into a kitchen counter. One person played a novice cook while another recorded how the cook followed a new recipe.">
+      <img src="images/Workshop1/02-paper-props.jpg" style="width:100%" onclick="onClick(this)" alt="We drew an oven, a burner and a frying pan on paper. Moving the pan around the counter let us try out the cooking steps before building a working appliance.">
+      <img src="images/Workshop1/03-oven-feedback.jpg" style="width:100%" onclick="onClick(this)" alt="A teammate played the smart oven, holding up the drawing and giving the cook a thumbs-up. We used that gesture to stand in for a simple confirmation from the oven.">
+      <img src="images/Workshop1/04-divided-attention.jpg" style="width:100%" onclick="onClick(this)" alt="As the cook reached for the container, the oven gave another hand signal. That moment raised a question for me: how would someone notice a visual prompt while both hands and eyes were busy?">
+      <img src="images/Workshop1/05-spilled-sauce.jpg" style="width:100%" onclick="onClick(this)" alt="We tipped over a cup of markers to simulate spilled sauce. The cook now had a mess to deal with mid-recipe. I would keep the current step visible and let the cook repeat the prompt when ready.">
+    </div>
+  </div>
+  
+  <div id="Workshop2" class="w3-row-padding">
+    <h2>Workshop 2</h2>
+    <div class="grid" style="width:100%;grid-template-columns:repeat(5,minmax(0,1fr))">
+      <div style="min-width:0"><video controls playsinline preload="metadata" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;background:black" poster="images/Workshop2/01-setup.jpg" src="images/Workshop2/knob-light.mp4" aria-label="Knob test · 10 s" aria-describedby="knob-light-description"><a href="images/Workshop2/knob-light.mp4">Watch Knob test · 10 s</a></video><details><summary style="cursor:pointer">Knob test · 10 s</summary><p id="knob-light-description">I adapted the lighting exercise to my project using the laptop screen. As I turned the Arduino knob, the wave shifted from green to gold, orange and blue, then back to green. The text kept moving throughout. See slide 39, Sensor input.</p></details></div>
+      <div style="min-width:0"><video controls playsinline preload="metadata" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;background:black" poster="images/Workshop2/wave-detail.jpg" src="images/Workshop2/wave-detail.mp4" aria-label="Wave detail · 1.5 s" aria-describedby="wave-detail-description"><a href="images/Workshop2/wave-detail.mp4">Watch Wave detail · 1.5 s</a></video><details><summary style="cursor:pointer">Wave detail · 1.5 s</summary><p id="wave-detail-description">Up close I could read INHALE and EXHALE along the curve. I used this short recording to compare the spacing of the letters with the shape of the wave. See slide 41, Spacing.</p></details></div>
+      <div style="min-width:0"><video controls playsinline preload="metadata" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;background:black" poster="images/Workshop2/hand-and-knob.jpg" src="images/Workshop2/hand-and-knob.mp4" aria-label="Two inputs · 13 s" aria-describedby="hand-and-knob-description"><a href="images/Workshop2/hand-and-knob.mp4">Watch Two inputs · 13 s</a></video><details><summary style="cursor:pointer">Two inputs · 13 s</summary><p id="hand-and-knob-description">One hand moves in front of the laptop while the other adjusts the knob. Around five seconds the wave turns orange, then returns to green. To check gesture accuracy, I would hold the knob still and compare a deliberate wave with a page turn. See slide 44, False triggers.</p></details></div>
+      <div style="min-width:0"><img src="images/Workshop2/knob-sampling.png" style="display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#272822;cursor:pointer" onclick="onClick(this)" alt="InnerWeatherKnob.ino, lines 25–35. I take eight readings from A0, discard the highest and lowest, and average the other six. This reduces the effect of a single spike before the sketch chooses a season.">Reading the knob</div>
+      <div style="min-width:0"><img src="images/Workshop2/serial-output.png" style="display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#272822;cursor:pointer" onclick="onClick(this)" alt="InnerWeatherKnob.ino, lines 51–63. The Uno sends a season code such as IW,128 at 9600 baud every 40 ms. TouchDesigner uses that code to change the palette while the words stay the same. See slide 40, Interaction.">Sending the season</div>
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="Activity1" >
+    <h2>Activity 1: My Research</h2>
+    <div class="grid">
+      <img src="images/Activity1/01-seasonal-particles.png" style="width:100%" onclick="onClick(this)" alt="My first question was how to keep the seasons without making the room feel busy. In Project 2 I changed the particles as well as the colour. The winter scene filled much more of the frame than spring.<br><small>Inner Weather, slide 39 · Knowns and unknowns · Visual design</small>">
+      <img src="images/Activity1/02-browser-waves.png" style="width:100%" onclick="onClick(this)" alt="I tried replacing the particles with words in a browser. From a distance the letters read as a wave. Up close I could pick out BLOOM. I wanted to keep both ways of looking at it.<br><small>Inner Weather, slide 39 · Knowns and unknowns · Software</small>">
+      <img src="images/Activity1/03-first-touchdesigner.png" style="width:100%" onclick="onClick(this)" alt="When I moved the spring scene into TouchDesigner, the letters packed together in regular rows. Compared with the browser version, I found myself following the lines of text instead of the movement.<br><small>Inner Weather, slide 41 · Test priorities · Spacing</small>">
+      <img src="images/Activity1/04-winter-words.png" style="width:100%" onclick="onClick(this)" alt="I switched to the winter preview to see what changed. STILL replaced BLOOM, so the season was choosing the words as well as the colour. I wanted the reader to decide what the scene meant.<br><small>Inner Weather, slide 40 · Research questions · Experience</small>">
+      <img src="images/Activity1/05-shared-vocabulary.png" style="width:100%" onclick="onClick(this)" alt="I settled on one set of words for all four seasons and left more space above and below the wave. Now the knob changes the colour while the same words drift through the room.<br><small>Inner Weather, slide 40 · Research questions · Interaction</small>">
+    </div>
+  </div>
+
+  <div id="Activity2" class="w3-row-padding">
+    <h2>Activity 2: My Research</h2>
+    <div class="grid">
+      <img src="images/Activity2/01-early-fish.png" style="width:100%" onclick="onClick(this)" alt="Could a word become a fish without taking over the scene? The ASCII Sharks project inspired this experiment. In my first version, the bright edge around BREATHE made the fish look like a shape filled with type. <br>Visual reference: stackedlol, <i>ASCII Sharks</i> (GitHub).<br><small>Inner Weather, slide 42 · Knowns and unknowns · Software</small>">
+      <img src="images/Activity2/02-early-ripple.png" style="width:100%" onclick="onClick(this)" alt="In this simulated ripple test, the enlarged letters and the fish competed for attention. I wanted a hand movement to disturb one part of the surface, then let it settle again.<br><small>Inner Weather, slide 42 · Knowns and unknowns · Camera</small>">
+      <img src="images/Activity2/03-quiet-surface.png" style="width:100%" onclick="onClick(this)" alt="I removed the permanent fish. In the idle preview, INHALE, EXHALE, REST and STILL move on their own. I wanted someone to be able to sit down and read without having to interact.<br><small>Inner Weather, slide 43 · Research questions · Experience</small>">
+      <img src="images/Activity2/04-released-word.png" style="width:100%" onclick="onClick(this)" alt="In the revised preview, the letters themselves form a smaller fish. A person can type a word and choose Release word. It swims across the wave once, then fades after about 22 seconds.<br><small>Inner Weather, slide 44 · Test priorities · Fish shape</small>">
+      <img src="images/Activity2/05-local-ripple.png" style="width:100%" onclick="onClick(this)" alt="This simulated ripple shows the revised scale beside the smaller fish. In a live test I would check whether a deliberate gesture moves the letters and whether ordinary movements like turning a page trigger them by accident.<br><small>Inner Weather, slide 44 · Test priorities · False triggers</small>">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="AdditionalResearch" class="w3-row-padding">
+    <h2>Additional Research or Workshops</h2>
+    <div class="grid">
+      <img src="images/AdditionalResearch/01-readings.svg" style="width:100%" onclick="onClick(this)" alt="I checked the physical knob against the original percentage output. Turning clockwise took the reading from 100 to 0, and the middle gave me 12 instead of the 50 I expected. Equal ranges in code would not feel equal at the desk.">
+      <img src="images/AdditionalResearch/02-thresholds.svg" style="width:100%" onclick="onClick(this)" alt="I used the midpoint reading to set the middle threshold near 128 on the 0–1023 scale. The other two thresholds are estimates. I would mark the actual switch positions on the dial before calling the spacing even.">
+      <img src="images/AdditionalResearch/03-filter.svg" style="width:100%" onclick="onClick(this)" alt="The new sketch takes eight readings, drops the highest and lowest, and averages the rest. It also uses slightly different thresholds in each direction so small changes near a boundary are less likely to flip the colour back and forth.">
+      <img src="images/AdditionalResearch/04-season-codes.svg" style="width:100%" onclick="onClick(this)" alt="I chose one message per season. A simulated run checked 450 messages against the TouchDesigner decoder, including quick turns and reversals. This tested the mapping in code, not how evenly the physical knob turns.">
+      <img src="images/AdditionalResearch/05-usb.svg" style="width:100%" onclick="onClick(this)" alt="The original project was listening on an old USB port. After I selected the connected Uno and uploaded the new sketch, I recorded 76 consecutive IW,128 messages in three seconds. That confirmed the spring signal was reaching the Mac. <br>Code note: I used ChatGPT to help write and test the Arduino and TouchDesigner code.">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+  <!-- Boilerplate -->
+  <div id="Project2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Project 3 Final Prototype</h2>
+    <p>Inner Weather began as a way to show how I felt. By Project 3, I wanted to choose the atmosphere around me instead. When I adapted the Workshop 2 lighting exercise to my laptop screen, I could turn the Arduino knob through four seasonal colours without interrupting the wave. That test convinced me to give the knob just one job: changing colour. The same words keep drifting, a hand gesture creates a local ripple, and typing a word releases a small fish made of its letters. It swims across once and fades.<br><br>In Workshop 2, I used the desk recordings to document how I tried the controls. Here, I pair those same clips on the left with still previews from TouchDesigner on the right so you can see details that were hard to capture on the laptop screen, including the simulated ripple and the letters that form the fish.
+    </p>
+    <video controls playsinline preload="none" style="width:100%;aspect-ratio:16/9" poster="images/final/inner-weather.jpg" src="images/final/inner-weather.mp4" aria-label="Inner Weather: desk tests on the left, TouchDesigner still previews on the right, including a simulated ripple and a close-up of the word BREATHE forming a fish.">
+      <a href="images/final/inner-weather.mp4">Watch the Inner Weather prototype test</a>
+    </video>
+  </div>
+  
+   <!-- Modal for full size images on click-->
+   <div id="modal01" class="w3-modal w3-grey" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-center w3-transparent" style ="padding:20px">
+      <img id="img01" class="w3-image">
+      <h2 id="caption"></h2>
+
+      <!-- <div id="urLink"></div> -->
+      <!-- <a id="urLink" class="container"><iframe class="responsive-iframe"></iframe></a> -->
+    <!-- </div> -->
+  </div>
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">w3.css</a></p></div>
+
+<script>
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+
+  // var captionUrl = document.getElementById("urLink");
+  // captionUrl.innerHTML = element.url;
+
+  //document.getElementById("urLink").src = element.url;
+}
+</script>
+
+</body>
+</html>
